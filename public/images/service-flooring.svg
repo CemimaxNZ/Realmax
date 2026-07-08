@@ -1,0 +1,22 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="900" rx="48" fill="#F4F7FB"/>
+  <rect x="96" y="92" width="1008" height="716" rx="36" fill="#FFFFFF"/>
+  <rect x="140" y="140" width="620" height="24" rx="12" fill="#18dbcb" fill-opacity="0.22"/>
+  <rect x="140" y="190" width="350" height="14" rx="7" fill="#111827" fill-opacity="0.12"/>
+  <rect x="140" y="260" width="920" height="420" rx="28" fill="url(#flooring)" />
+  <defs>
+    <linearGradient id="flooring" x1="140" y1="260" x2="1060" y2="680" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#111827"/>
+      <stop offset="1" stop-color="#18dbcb"/>
+    </linearGradient>
+  </defs>
+  <g opacity="0.18">
+    <rect x="180" y="310" width="840" height="40" rx="20" fill="#FFFFFF"/>
+    <rect x="180" y="376" width="840" height="40" rx="20" fill="#FFFFFF"/>
+    <rect x="180" y="442" width="840" height="40" rx="20" fill="#FFFFFF"/>
+    <rect x="180" y="508" width="840" height="40" rx="20" fill="#FFFFFF"/>
+    <rect x="180" y="574" width="840" height="40" rx="20" fill="#FFFFFF"/>
+  </g>
+  <circle cx="976" cy="172" r="84" fill="#18dbcb" fill-opacity="0.12"/>
+  <text x="140" y="760" fill="#111827" fill-opacity="0.82" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="700">Flooring</text>
+</svg>
